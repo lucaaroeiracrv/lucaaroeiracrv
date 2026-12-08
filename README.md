@@ -15,7 +15,7 @@ Sou formado em Tecnologia da Informação e tenho 19 anos. Bem-vindo ao meu perf
 ### 📈 Gráfico de atividades
 
 <p align="center">
-  <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=lucaaroeiracrv&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area_color=161b22&area=true&hide_border=true" alt="Gráfico de atividades do GitHub" width="100%" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lucaaroeiracrv&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area_color=161b22&area=true&hide_border=true" alt="Gráfico de atividades do GitHub" width="100%" />
 </p>
 
 ---
