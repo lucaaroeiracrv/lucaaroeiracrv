@@ -94,7 +94,7 @@ Estou aprendendo mais sobre:
 ---
 
 <p align="center">
-  <img src="https://odo.umt0x.workers.dev/@lucaaroeiracrv?theme=flip&amp;length=4&amp;num=787" alt="Visitor count">
+  <img src="https://odo.umt0x.workers.dev/@lucaaroeiracrv?theme=flip&amp;length=4&amp;num=800" alt="Visitor count">
 </p>
 
 ---
